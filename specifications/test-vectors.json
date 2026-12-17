@@ -1,0 +1,129 @@
+{
+  "identifier": "island-kennitala",
+  "crate": "island-kennitala",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "120174-3399",
+      "expected": "Ok",
+      "compact": "1201743399"
+    },
+    {
+      "id": "TV-2",
+      "input": "010130-2989",
+      "expected": "Ok",
+      "compact": "0101302989"
+    },
+    {
+      "id": "TV-3",
+      "input": "010130-2999",
+      "expected": "Checksum",
+      "compact": "0101302999"
+    },
+    {
+      "id": "TV-4",
+      "input": "010130-2985",
+      "expected": "Structure",
+      "compact": "0101302985"
+    },
+    {
+      "id": "TV-5",
+      "input": "320130-2989",
+      "expected": "Date",
+      "compact": "3201302989"
+    },
+    {
+      "id": "TV-6",
+      "input": "010130-298",
+      "expected": "Length",
+      "compact": "010130298"
+    },
+    {
+      "id": "TV-7",
+      "input": "010130-298x",
+      "expected": "Characters",
+      "compact": "010130298x"
+    },
+    {
+      "id": "TV-8",
+      "input": "5201740019",
+      "expected": "Ok",
+      "compact": "5201740019"
+    },
+    {
+      "id": "TV-9",
+      "input": "2902000080",
+      "expected": "Ok",
+      "compact": "2902000080"
+    },
+    {
+      "id": "TV-10",
+      "input": "1201740709",
+      "expected": "Checksum",
+      "compact": "1201740709"
+    },
+    {
+      "id": "TV-11",
+      "input": "1201743391",
+      "expected": "Structure",
+      "compact": "1201743391"
+    },
+    {
+      "id": "TV-12",
+      "input": "2902000088",
+      "expected": "Date",
+      "compact": "2902000088"
+    },
+    {
+      "id": "TV-13",
+      "input": "§20174-3399",
+      "expected": "Characters",
+      "compact": "§201743399"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "120174-3399",
+      "compact": "1201743399"
+    },
+    {
+      "id": "CV-2",
+      "input": "010130-2989",
+      "compact": "0101302989"
+    },
+    {
+      "id": "CV-3",
+      "input": "010130-2999",
+      "compact": "0101302999"
+    },
+    {
+      "id": "CV-4",
+      "input": "010130-2985",
+      "compact": "0101302985"
+    },
+    {
+      "id": "CV-5",
+      "input": "320130-2989",
+      "compact": "3201302989"
+    },
+    {
+      "id": "CV-6",
+      "input": "010130-298",
+      "compact": "010130298"
+    },
+    {
+      "id": "CV-7",
+      "input": "010130-298x",
+      "compact": "010130298x"
+    }
+  ]
+}

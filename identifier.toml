@@ -1,0 +1,34 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "island-kennitala"
+crate = "island-kennitala"
+owner_team = "publicprojects-io/island-kennitala-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["010130-2989", "ok"],
+    ["010130-2999", "checksum"],
+    ["010130-2985", "structure"],
+    ["320130-2989", "date"],
+    ["010130-298", "length"],
+    ["010130-298x", "characters"],
+]
+
+[country]
+name = "Ísland"
+name_en = "Iceland"
+iso = "IS"
+
+[identifier]
+name = "Kennitala"
+name_en = "Personal Identity Code (Kennitala)"
+reference_title = "Kennitala"
+reference_url = "https://en.wikipedia.org/wiki/Kennitala"
+description = "Ten-digit identifier in the form DDMMYY-RRCC: the first six digits are the date of birth, the next two are a random serial, then a Modulus-11 check digit, and a final digit denoting the century of birth (9 for 19th, 0 for 20th, 1 for 21st)."
+where_found = "Icelandic National Registry (Þjóðskrá Íslands) record, national ID card, passport, driving licence, and all official forms and contracts."
+format = "10 digits where the first 6 are the date of birth (DDMMYY)."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateIslandKennitala"

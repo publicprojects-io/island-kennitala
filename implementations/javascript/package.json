@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/island-kennitala-with-javascript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Personal Identity Code (Kennitala) of Iceland: format, embedded date and check digit where published. Vanilla JavaScript, no dependencies.",
   "keywords": [
     "national-identifier",

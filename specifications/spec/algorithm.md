@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Personal Identity Code (Kennitala) (Iceland)"
 identifier: island-kennitala
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -219,5 +219,5 @@ function is_calendar_date(year, month, day):
 
 ## Source
 
-The reference implementation is section `island-kennitala` of `generator/defs/island-kennitala/defs/rust.rs` in the Rust
+The reference implementation is section `island-kennitala` of `island-kennitala/defs/rust.rs` in the Rust
 generator, emitted as the crate [`island-kennitala`](https://github.com/publicprojects-io/island-kennitala/tree/main/implementations/rust).

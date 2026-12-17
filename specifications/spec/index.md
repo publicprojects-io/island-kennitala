@@ -1,7 +1,7 @@
 ---
 title: "Specification: Personal Identity Code (Kennitala) (Iceland)"
 identifier: island-kennitala
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Personal Identity Code (Kennitala) — Kennitala |
 | Country | Iceland (Ísland), ISO 3166 code `IS` |
 | Slug | `island-kennitala` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`island-kennitala`](https://github.com/publicprojects-io/island-kennitala/tree/main/implementations/rust) (Rust) |
 

@@ -1,6 +1,6 @@
 .{
     .name = .island_kennitala,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0x6641fcde9c511f1c, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},

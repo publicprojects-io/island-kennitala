@@ -1,7 +1,7 @@
 ---
 title: "island-kennitala-with-specifications"
 identifier: island-kennitala
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

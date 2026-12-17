@@ -1,7 +1,7 @@
 defmodule PublicProjects.IslandKennitala.MixProject do
   use Mix.Project
 
-  @version "0.1.0"
+  @version "0.1.1"
   @source_url "https://github.com/publicprojects-io/island-kennitala"
   @package_url "https://github.com/publicprojects-io/island-kennitala/tree/main/implementations/elixir"
 

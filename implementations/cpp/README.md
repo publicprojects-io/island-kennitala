@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::island_kenni
 include(FetchContent)
 FetchContent_Declare(island_kennitala
   GIT_REPOSITORY https://github.com/publicprojects-io/island-kennitala.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(island_kennitala)
 target_link_libraries(your_target PRIVATE publicprojects::island_kennitala)
